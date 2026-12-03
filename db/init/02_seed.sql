@@ -16,3 +16,5 @@ INSERT INTO reservations (client_id, livre_id, date_retrait, statut) VALUES
     (1, 1, CURRENT_DATE + 1, 'en_attente'),
     (2, 2, CURRENT_DATE, 'prete'),
     (3, 3, CURRENT_DATE - 2, 'retiree');
+
+
